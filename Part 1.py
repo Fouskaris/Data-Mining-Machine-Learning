@@ -6,7 +6,7 @@ import glob
 import os
 
 # ΦΟΡΤΩΣΗ  ΔΕΔΟΜΕΝΩΝ
-folder_path = r"C:\Users\User\OneDrive\Desktop\Εργασία Εξόρυξης Δεδομένων 1100632-1100747"
+folder_path = "./data"
 all_files = glob.glob(os.path.join(folder_path, "*.csv"))
 
 print(f"Βρέθηκαν {len(all_files)} CSV αρχεία. \n")
